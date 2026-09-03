@@ -1,0 +1,12 @@
+ .aviso {
+    color: #0B6B3A;
+    background-color: #E6F4EC;
+    padding: 12px 14px;
+    border-left: 6px solid #0B6B3A;
+ }
+ body {
+  font-family: system-ui, Arial, sans-serif;
+  background: #2b8333;
+  margin: 0;
+  padding: 24px;
+}  
